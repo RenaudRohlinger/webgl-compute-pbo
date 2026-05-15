@@ -8,6 +8,13 @@ This repository contains an example that demonstrates a technique akin to comput
 <br/>
 [<img width="720" alt="image" src="https://github.com/RenaudRohlinger/webgl-compute-pbo/assets/15867665/257a975f-3441-49b1-8406-e34c7a2f07e4">](https://webgl-compute-pbo.renaudrohlinger.com/)
 
+## Three.js starter
+
+`three-simple-renderer.html` is a standalone Three.js version of the renderer idea. It uses a
+`THREE.DataTexture` plus a small GLSL3 shader to display animated texture values as a pixelated strip.
+This intentionally keeps the example simple: it demonstrates the Three.js scene, renderer, data texture,
+shader, animation loop, and debug readout without re-implementing the full transform-feedback/PBO pipeline.
+
 ## Overview
 The example showcases how to process vertex data every second through transform feedback. The processed results, stored in an array buffer, are then transferred to a texture using a PBO (`gl.PIXEL_UNPACK_BUFFER`) that will be used as input in the next frame. This method keeps the processed data entirely on the GPU, enhancing performance.
 
